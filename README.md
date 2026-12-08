@@ -1,3 +1,4 @@
+
 # QA портфолио — Ярослав Коновалов
 Trainee / Junior QA Engineer · ручное и API-тестирование, SQL
 
@@ -25,4 +26,6 @@ Trainee / Junior QA Engineer · ручное и API-тестирование, SQ
 - [ ] SQL: JOIN, агрегаты, подзапросы — [pgexercises](sql)
 
 ## Контакты
-📧 Почта: [kuber01@mail.ru](mailto:kuber01@mail.ru) · 💬 Telegram: [@kuber01](https://t.me/kuber01) · 💼 [Резюме на HH.ru](https://spb.hh.ru/resume/313b553aff0dfb097b0039ed1f7a7670513158)
+- ✉️ Почта: [kuber01@mail.ru](mailto:kuber01@mail.ru)
+- 💬 Telegram: [@kuber01](https://t.me/kuber01)
+- 💼 [Резюме на HH.ru](https://spb.hh.ru/resume/313b553aff0dfb097b0039ed1f7a7670513158)
