@@ -13,8 +13,8 @@ Trainee / Junior QA Engineer · ручное и API-тестирование, SQ
 
 | # | Блок | Объект | Артефакты | Статус |
 |---|------|--------|-----------|--------|
-| 01 | Веб-тестирование | [saucedemo.com](https://saucedemo.com) | чек-лист, тест-кейсы, баг-репорты | 🟡&nbsp;в&nbsp;работе |
-| 02 | Тест-дизайн | [demoqa.com](https://demoqa.com) | классы эквивалентности, граничные значения, таблица решений, CRUD таблиц, баги | ⚪&nbsp;запланировано |
+| 01 | Веб-тестирование | [saucedemo.com](https://saucedemo.com) | чек-лист, тест-кейсы, баг-репорты | 🟢&nbsp;готово |
+| 02 | Тест-дизайн | [demoqa.com](https://demoqa.com) | классы эквивалентности, граничные значения, таблица решений, CRUD таблиц, баги | 🟡&nbsp;в&nbsp;работе |
 | 03 | API | [Petstore](https://petstore3.swagger.io/), [Restful Booker](https://restful-booker.herokuapp.com/apidoc/index.html) | коллекции Postman: CRUD, негатив, авторизация, автопроверки | ⚪&nbsp;запланировано |
 | 04 | SQL | [pgexercises](https://pgexercises.com/) (PostgreSQL) | ~30 запросов: выборки, JOIN, агрегаты, подзапросы | ⚪&nbsp;запланировано |
 
